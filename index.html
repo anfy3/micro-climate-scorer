@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Micro Climate Scorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌍 Real Estate Micro-Climate Scorer</h1>
+
+<div class="input-box">
+    <input type="text" id="location" placeholder="Enter location">
+    <button onclick="analyze()">Analyze</button>
+</div>
+
+<div id="loading">Loading...</div>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h2>🌫 Air Quality</h2>
+        <p id="aqi"></p>
+        <p id="pm25"></p>
+    </div>
+
+    <div class="card">
+        <h2>🚶 Walkability</h2>
+        <p id="walk"></p>
+    </div>
+
+    <div class="card">
+        <h2>🌍 Earthquake Risk</h2>
+        <p id="quake"></p>
+    </div>
+
+    <div class="card">
+        <h2>🌊 Flood Risk</h2>
+        <p id="flood"></p>
+    </div>
+
+    <div class="card score">
+        <h2>⭐ Overall Score</h2>
+        <p id="score"></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
